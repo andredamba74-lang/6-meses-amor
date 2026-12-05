@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Little Story ❤️</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- PRIMEIRA TELA: PALAVRA-PASSE -->
+
+    <main class="entrada" id="telaEntrada">
+
+        <div class="coracao">❤️</div>
+
+        <h1>Our Little Story</h1>
+
+        <p>Um pequeno lugar, uma grande história...</p>
+
+        <div class="caixa-senha">
+
+            <h2>Este lugar é só nosso</h2>
+
+            <p>Introduz a nossa palavra-passe para continuar.</p>
+
+            <input
+                type="password"
+                id="senha"
+                placeholder="A nossa palavra-passe"
+            >
+
+            <button onclick="entrar()">Desbloquear ❤️</button>
+
+            <p id="mensagem"></p>
+
+        </div>
+
+        <footer>
+            Feito com amor, para o amor da minha vida.
+        </footer>
+
+    </main>
+
+
+    <!-- SEGUNDA TELA: A NOSSA DATA -->
+
+    <section class="segunda-tela" id="telaHistoria">
+
+        <div class="conteudo-historia">
+
+            <p class="pequeno-titulo">
+                UMA DATA, UMA HISTÓRIA, DOIS CORAÇÕES
+            </p>
+
+            <div class="coracao-grande">❤️</div>
+
+            <h1>05.06.2026</h1>
+
+            <div class="linha"></div>
+
+            <h2>Hoje celebramos 6 meses de nós!</h2>
+
+            <p class="mensagem-romantica">
+                Seis meses desde que começámos a escrever
+                uma história que hoje significa tanto para mim.
+            </p>
+
+            <div class="contador">
+                <span>MEIO ANO DE AMOR</span>
+            </div>
+
+            <p class="frase-final">
+                E este é apenas o começo... 🌹
+            </p>
+
+            <button onclick="mostrarGaleria()">
+                Continuar a nossa história ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TERCEIRA TELA: GALERIA DE FOTOGRAFIAS -->
+
+    <section class="galeria" id="telaGaleria">
+
+        <div class="conteudo-galeria">
+
+            <p class="pequeno-titulo">
+                AS NOSSAS PEQUENAS GRANDES MEMÓRIAS
+            </p>
+
+            <h1>Momentos nossos ❤️</h1>
+
+            <p class="introducao-galeria">
+                Cada fotografia guarda um pedacinho
+                da história que estamos a construir.
+                São momentos que quero guardar para sempre.
+            </p>
+
+
+            <!-- FOTOGRAFIAS -->
+
+            <div class="fotos">
+
+                <div class="foto">
+                    <img src="imagens/img1.jpg" alt="Memória 1">
+                    <p>Uma memória especial ❤️</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img2.jpg" alt="Memória 2">
+                    <p>Contigo é diferente.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img3.jpg" alt="Memória 3">
+                    <p>Momentos nossos 🌹</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img4.jpg" alt="Memória 4">
+                    <p>Uma história bonita.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img5.jpg" alt="Memória 5">
+                    <p>Mais um motivo para sorrir.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img6.jpg" alt="Memória 6">
+                    <p>Gosto de nós dois.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img7.jpg" alt="Memória 7">
+                    <p>Recordações que ficam.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img8.jpg" alt="Memória 8">
+                    <p>O meu lugar favorito ❤️</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img9.jpg" alt="Memória 9">
+                    <p>Mais um capítulo nosso.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img10.jpg" alt="Memória 10">
+                    <p>Que bom ter-te comigo.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img11.jpg" alt="Memória 11">
+                    <p>Pequenos grandes momentos.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img12.jpg" alt="Memória 12">
+                    <p>És especial para mim.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img13.jpg" alt="Memória 13">
+                    <p>Mais uma recordação.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img14.jpg" alt="Memória 14">
+                    <p>Quero mais momentos assim.</p>
+                </div>
+
+                <div class="foto">
+                    <img src="imagens/img15.jpg" alt="Memória 15">
+                    <p>E a nossa história continua... ❤️</p>
+                </div>
+
+            </div>
+
+
+            <button onclick="mostrarCarta()">
+                Ler a minha carta ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+<!-- QUARTA TELA: A NOSSA CARTA -->
+
+<section class="tela-carta" id="telaCarta">
+
+    <div class="conteudo-carta">
+
+        <p class="pequeno-titulo">
+            UMA MENSAGEM DO MEU CORAÇÃO PARA TI
+        </p>
+
+        <h1>Para o amor da minha vida, Arminda Gemusse ❤️</h1>
+
+        <p class="subtitulo-carta">
+            Há coisas que merecem ser ditas com calma...
+        </p>
+
+        <!-- ENVELOPE -->
+
+        <div class="envelope" id="envelope">
+
+            <div class="selo">❤️</div>
+
+        </div>
+
+        <button id="botaoAbrir" onclick="abrirCarta()">
+            Abrir a minha carta 💌
+        </button>
+
+
+        <!-- CONTEÚDO DA CARTA -->
+
+        <article class="carta-texto" id="cartaTexto">
+
+            <h2>Bom dia, meu amor. ❤️</h2>
+
+            <p>
+                Hoje quero começar agradecendo a Deus por te ter na minha vida.
+                Tem sido uma mistura de várias coisas, tanto boas, tanto ruins.
+                Acho que é disso que é feito o relacionamento, de coisas boas e ruins.
+            </p>
+
+            <p>
+                Algo que eu digo sempre, eu amo ficar sozinho, amo desfrutar
+                da minha companhia. Descobri que eu realmente te amo na primeira
+                vez que fiquei sozinho e eu n queria estar sozinho, queria estar
+                com vc. 🥺
+                Vc me faz bem demais, Vc é meu tudo e eu te amo muito. ❤️
+            </p>
+
+            <p>
+                Parabéns pelo nossos primeiros 6 meses (meio ano) e como vc disse,
+                que venha mais 6 meses, 6 anos e 6 décadas. 🌹
+            </p>
+
+            <p>
+                Obrigado por me amar, por me aturar, pela atenção que tens me dado,
+                pela companhia, por nunca me deixar ficar só.
+                Obrigado pelos todos aprendizados, tens me tornado melhor a cada dia
+                e isso é incrível, eu quero realmente me tornar alguém melhor pra ti.
+            </p>
+
+            <p>
+                Desculpa pelas vezes que fiz vc duvidar que eu te amo,
+                por vc achar que eu estava nem aí pea ti após as nossas brigas.
+                Desculpa pelas vezes que n cuidei direito de vc,
+                é a minha primeira vez cuidando de uma princesa,
+                ainda estou aprendendo.
+            </p>
+
+            <p>
+                Vc é amor da minha vida, vc é minha paz,
+                e quero fazer de tudo pra n te perder,
+                que os próximos 6 meses sejam realmente melhores,
+                que tentemos melhorar ainda mais pra nos tornarmos
+                alguém melhor para o outro.
+            </p>
+
+            <p>
+                Feliz 6 meses amor da minha vida, que a data n passe em branco,
+                mesmo que adiemos a comemoração, n deixaremos passar em branco.
+            </p>
+
+            <p>
+                Fiquei sem mais nd pra dizer, so me restou chorar. 😭❤️
+            </p>
+
+            <div class="assinatura">
+
+                <div class="linha-assinatura"></div>
+
+                <h2>Com todo o meu amor, ❤️</h2>
+
+                <p>Para sempre, nós dois. 🌹</p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
